@@ -1,0 +1,5 @@
+{
+  "name": "Leitor de Radiografia Pulmonar AI",
+  "description": "Uma aplicação web para auxiliar profissionais de saúde na análise de radiografias pulmonares usando a API Gemini para obter insights baseados em IA.",
+  "requestFramePermissions": []
+}
